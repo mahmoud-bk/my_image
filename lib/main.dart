@@ -106,7 +106,7 @@ class MyApp extends StatelessWidget {
                         Icon(Icons.restaurant,color:Colors.green,),
                         Text("Feeds:",style: TextStyle(fontWeight: FontWeight(600)),),
                         Text("4_6"),
-
+                        Text("4_6"),
                       ],
                     ),
                   ],
